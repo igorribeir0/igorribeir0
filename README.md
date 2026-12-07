@@ -52,10 +52,11 @@ These repositories showcase personal projects and prototypes. Their individual d
 ## GitHub activity
 
 <div align="center">
-  <img width="100%" alt="Public GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=igorribeir0&bg_color=0D1117&color=C4B5FD&line=60A5FA&point=FFFFFF&area=true&hide_border=true" />
-  <img width="48%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=igorribeir0&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
-  <img width="48%" alt="Most used languages in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=igorribeir0&layout=compact&theme=github_dark&hide_border=true" />
+  <a href="https://github.com/igorribeir0?tab=repositories"><img width="100%" alt="Public repository statistics" src="./assets/github-activity.svg" /></a>
 </div>
+
+[View my live contributions on GitHub](https://github.com/igorribeir0#user-activity-overview) · [Explore public repositories and languages](https://github.com/igorribeir0?tab=repositories)
+
 
 <div align="center">
   <p><strong>Let's connect and build something meaningful.</strong></p>
